@@ -3,11 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leavex</title>
+    <link rel="icon" href="./icons/favIcon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title>LEAVEX</title>
+    <style>
+        *
+        {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body
+        {
+            font-family: 'Trebuchet MS';
+            letter-spacing: 2px;
+        }
+    </style>
+    <script src="./script.js"></script>
 </head>
-<body>
-    
+<body style="background-color: rgb(228, 235, 238);" class="text-dark">
+    <header class="bg-dark text-white p-4 pb-2 text-center">    
+        <h1 class="bi-calendar-check fs-1 fw-bolder"> LEAVEX</h1>
+        <p class="fw-bold">Employee Leave Management System</p>
+    </header>
+    <main class="text-center m-3 mt-5 d-flex flex-column align-items-center ">
+        <h2 class="fw-bolder">Welcome to LEAVEX!</h2>
+        <p class="fw-bold">Employee Leave Portal</p>
+        <p>Submit your leave request and get approval.</p>
+        <button class="btn btn-dark" onclick="leaveApplication()">Apply for Leave</button>
+
+        <div class="border border-2 border-dark rounded-4 shadow-lg p-4 w-75 m-5 bg-white text-center" >
+            <h5 class="fw-bolder mt-3 fs-4">Leave Request Status</h5>
+            <p id="leaveStatus" class="text-center">Your leave details will appear here.</p>
+        </div>
+    </main>
 </body>
 </html>
-
-LP_02_12_26_(LEAVEX_EmployeeLeaveManagementSystem)
